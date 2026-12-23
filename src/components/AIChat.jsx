@@ -2,7 +2,7 @@
 import { useState } from "react";
 import "./AIChat.css";
 
-const API_URL = "http://localhost:5000/api/chat";
+const API_URL = "https://suhani-digital-universe.onrender.com/api/chat";
 
 const suggestions = [
   "Tell me about your projects",
