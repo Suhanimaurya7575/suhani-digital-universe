@@ -99,8 +99,7 @@ Web Developer | Full Stack Developer
 
 🎓 BCA Student at Integral University
 
-- GitHub: [@Suhanimaurya7575](https://github.com/Suhanimaurya7575)
-- LinkedIn: [Suhani Maurya](https://www.linkedin.com/in/suhani-maurya/)
+
 
 ---
 
